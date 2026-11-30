@@ -25,7 +25,9 @@ Optional environment variables (see `.env.example`): `HF_TOKEN`, `OPENAI_API_KEY
 
 ## Expected results
 
-Each recipe prints its evaluation metrics; fill in the tables in the recipe READMEs after a run.
+> **Status:** experiments in progress. Each recipe README will report measured numbers (no estimates).
+
+Each recipe prints its evaluation metrics at the end of a run.
 
 ## License
 

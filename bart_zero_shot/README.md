@@ -12,6 +12,6 @@ python zero_shot.py --text "I really love my life"
 python zero_shot.py --evaluate --max-samples 500     # TweetEval sentiment test subset
 ```
 
-**Expected results**: zero-shot accuracy / macro-F1 on TweetEval sentiment: _TBD after a run_. Compare them with the fine-tuned model in `../tweet_sentiment_roberta`.
+**Expected results**: zero-shot accuracy / macro-F1 on TweetEval sentiment: _TBD (experiments in progress)_. Compare them with the fine-tuned model in `../tweet_sentiment_roberta`.
 
 Credits: Yin, W., Hay, J., & Roth, D. (2019). *Benchmarking Zero-shot Text Classification.* Lewis, M., et al. (2020). *BART.*

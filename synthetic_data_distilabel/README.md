@@ -14,6 +14,6 @@ python generate_and_train.py --llm openai --model gpt-4o-mini --num-generations 
 
 Outputs: `outputs/synthetic_ag_news/synthetic.jsonl` (gitignored) and the accuracy on a real AG News test sample.
 
-**Expected results**: number of synthetic examples per label and SetFit accuracy on real data: _TBD after a run_. Generation costs API credits.
+**Expected results**: number of synthetic examples per label and SetFit accuracy on real data: _TBD (experiments in progress)_. Generation costs API credits.
 
 Credits: adapted from the distilabel documentation tutorial *"Generate synthetic text classification data"* (Argilla / Hugging Face). Task design follows Wang, L., et al. (2024). *Improving Text Embeddings with Large Language Models.*

@@ -9,6 +9,6 @@ python train.py --epochs 3
 
 TweetEval's official metric for this task is **macro-averaged recall**; the script prints it in the classification report.
 
-**Expected results** (test): accuracy / macro-F1 / macro recall: _TBD after a run_. The TweetEval paper reports its own RoBERTa baselines for comparison.
+**Expected results** (test): accuracy / macro-F1 / macro recall: _TBD (experiments in progress)_. The TweetEval paper reports its own RoBERTa baselines for comparison.
 
 Credits: Barbieri, F., et al. (2020). *TweetEval: Unified Benchmark and Comparative Evaluation for Tweet Classification.*

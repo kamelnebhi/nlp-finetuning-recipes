@@ -13,6 +13,6 @@ python train.py --mode tune --num-samples 8 --num-workers 1
 
 Set `RAY_TMPDIR` to move Ray's temporary files, for example onto a larger disk.
 
-**Expected results**: accuracy on the evaluation subset, plus `outputs/bert_yelp/tune_results.csv` with one row per trial. _TBD after a run._
+**Expected results**: accuracy on the evaluation subset, plus `outputs/bert_yelp/tune_results.csv` with one row per trial. _TBD (experiments in progress)._
 
 Credits: based on the Ray documentation example *"Fine-tune a Hugging Face Transformers model with Ray Train"*.

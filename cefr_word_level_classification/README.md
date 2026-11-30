@@ -11,4 +11,4 @@ pip install -r requirements.txt
 python train.py --epochs 5 --predict "The ubiquitous smartphone changed everything"
 ```
 
-**Expected results** (test): word-level accuracy / QWK: _TBD after a run_.
+**Expected results** (test): word-level accuracy / QWK: _TBD (experiments in progress)_.
